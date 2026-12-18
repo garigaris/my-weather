@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "python.testing.unittestEnabled": true,
+  "python.testing.unittestArgs": ["-s", "src/tests", "-p", "test_*.py"]
+}
